@@ -1,0 +1,54 @@
+Array
+(
+    [username] => dabeng
+    [email] => dabeng@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [username] => dabeng
+    [email] => dabeng@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [nama] => we
+    [email] => we@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [nama] => we
+    [email] => we@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [nama] => we
+    [email] => we@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [nama] => we
+    [email] => we@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [nama] => we
+    [email] => we@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [username] => dabeng
+    [email] => dabeng@gmail.com
+    [password] => 123456
+)
+Array
+(
+    [username] => dabeng
+    [email] => dabeng@gmail.com
+    [password] => 123456
+)
